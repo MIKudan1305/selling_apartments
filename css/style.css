@@ -1,0 +1,346 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background-color: #c8c8c8;
+}
+
+.metro-icon {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 15px; 
+}
+
+.card__text {
+  font-size:  14px;
+  line-height: 35px;
+  color: #c8c8c8;;
+}
+
+.card__link:hover {
+  opacity: 0.7;
+  transform: translateY(-5px)
+}
+
+/* панель фильтров */
+
+.sidebar {
+  width: 270px;
+  min-width: 200px;
+}
+
+.widget:not(:last-child) {
+  margin-bottom: 30px;
+}
+
+.widget_title {
+  position: relative;
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.widget_title::after {
+  content: "";
+  height: 20px;
+  width: 20px;
+  position: absolute;
+  right: 0;
+  top: 0;
+  background-image:url("../img/chevron-up.svg");
+  background-repeat: no-repeat;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Близость к метро */
+
+.location {
+  background-color:#ffffff;
+  border-radius: 4px;
+  width: 100%;
+}
+
+.location_row {
+  display: flex;
+}
+
+.location_row:first-child {
+  overflow: hidden;
+  border-radius: 4px 0 0;
+  border: solid 1px #d6d6d6;
+}
+
+.location_row:last-child {
+  overflow: hidden;
+  border-radius: 0 0 4px 4px;
+  border: solid 1px #d6d6d6;
+  border-top: none;
+}
+
+.distance_label {
+  flex-grow: 1;
+  border: none;
+  padding: auto 15px auto 15px;
+  height: 50px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 50px;
+  color: #3C3C3C;
+  cursor: pointer;
+  transition: background-color 0.6s;
+}
+
+.distance_location {
+  height: 1px;
+  width: 1px;
+  position: absolute;
+  opacity: 0;
+}
+
+.distance_label:hover {
+  background-color: #fff0bb;
+}
+
+.distance_location:checked + .distance_label {
+  background-color:#FFCF26;
+}
+
+.distance_location:checked + .distance_label:hover {
+  background-color:#fe9d1fde;
+}
+
+/* Cрок сдачи */
+
+.radio_group {
+  display: flex;
+  cursor: pointer;
+}
+
+.radio_group:not(:last-child) {
+  margin-bottom: 15px;
+}
+
+.lease_period {
+  display: none;
+}
+
+.radio_fake {
+  position: relative;
+  display: inline-block;
+  vertical-align: bottom;
+  height: 20px;
+  width: 20px;
+  background-color: #fff;
+  border: 1px solid #777 ;
+  border-radius: 50%;
+}
+
+.radio_title {
+  font-size: 16px;
+  line-height: 1.18;
+  color: #000;
+  margin-left: 5px;
+}
+
+.lease_period:checked ~ .radio_fake {
+  background-color: #FFE074;
+}
+
+.lease_period:checked ~ .radio_title {
+  font-weight: bold;
+}
+
+.lease_period:checked ~ .radio_fake::before {
+  position: absolute;
+  content: "";
+  width: 6px;
+  height: 6px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background-color: #3C3C3C;
+}
+
+/* Дополнительные опции */
+
+.checkbox_group {
+  display: flex;
+  cursor: pointer;
+}
+
+.checkbox_group:not(:last-child) {
+  margin-bottom: 15px;
+}
+
+.extra_options {
+  display: none;
+}
+
+.checkbox_fake {
+  position: relative;
+  display: inline-block;
+  vertical-align: bottom;
+  width: 20px;
+  height: 20px;
+  background-color: #fff;
+  border: 1px solid #777;
+  border-radius: 2px;
+}
+
+.checkbox_title {
+  margin-left: 5px; /*Пусть будет, так красивее =D */
+  font-size: 16px;
+  line-height: 1.18;
+  color: #000;
+}
+
+.extra_options:checked ~ .checkbox_fake {
+  background-color: #FFE074;
+}
+
+.extra_options:checked ~ .checkbox_title {
+  font-weight: bold;
+}
+
+.extra_options:checked ~ .checkbox_fake::before {
+  position: absolute;
+  content: "";
+  width: 18px;
+  height: 18px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: url(../img/check.svg) no-repeat center;
+}
+
+.widget_hiden {
+  display: none;
+}
+
+.show_more {
+  display: inline-block;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  font-size: 16px;
+  line-height: 1.18;
+  color: #4290c9;
+  padding: 0;
+  cursor: pointer;
+}
+
+/*Услуги 0*/
+
+.togle {
+  cursor: pointer;
+}
+
+.realtor_comission {
+  display: none
+}
+
+.toggle_title {
+  font-size: 16px;
+  line-height: 1.18;
+  color: #000;
+}
+
+.toggle_fake {
+  position: relative;
+  display: inline-block;
+  vertical-align: bottom;
+  width: 37px;
+  height: 20px;
+  background-color: #8f8f8f;
+  border-radius: 10px;
+}
+
+.toggle_fake::before {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  content: "";
+  width: 16px;
+  height: 16px;
+  background-color: #3b3b3b;
+  border-radius: 50%;
+  transition: all 0.2s ease-in;
+}
+
+.realtor_comission:checked ~ .toggle_fake {
+  background-color: #FFE074;
+}
+
+.realtor_comission:checked ~ .toggle_title {
+  font-weight: bold;
+}
+
+.realtor_comission:checked ~ .toggle_fake::before {
+  left: 19px;
+}
+
+/*Фильтры*/
+
+.filter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 50px;
+  background-color: #fff;
+  border: solid 1px #D6D6D6;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1.18;
+  color: #3c3c3c;
+  transition: background-color 0.2s ease-in;
+}
+
+.filter:hover {
+  background-color: #e7e7e7;
+  transition: background-color 0.25s ease-in-out; /*Для вайбика*/
+}
+
+.btn_submit {
+  margin-bottom: 10px;
+  border: none;
+  background-color: #FFCF26;
+  color: black;
+}
+
+.btn_submit:hover {
+  background-color: #ffe173;
+}
+
+@media (max-width: 1200px) {
+  .container {
+    width: 830px;
+  }
+}
+
+@media (max-width: 829px) {
+  .container {
+    width: 600px;
+  }
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 15px;
+    background-color: white;
+    box-shadow: 0px 0px 20px 4px rgb(0 0 0 / 37%);
+  }
+}
+
+@media (max-width: 599px) {
+  .cards-holder {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+}
